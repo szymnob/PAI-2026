@@ -1,0 +1,166 @@
+.monthly-overview {
+  background: var(--panel-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--panel-border);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+  margin-bottom: 2.5rem;
+}
+
+.monthly-overview h2 {
+  font-family: var(--font-heading);
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.monthly-overview h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--primary);
+  border-radius: 2px;
+}
+
+.monthly-overview.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  color: var(--text-muted);
+}
+
+.monthly-chart-wrapper {
+  margin-bottom: 1.5rem;
+}
+
+/* Custom Tooltip */
+.monthly-tooltip {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 14px 18px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  min-width: 200px;
+}
+
+.monthly-tooltip-title {
+  margin: 0 0 10px 0;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: var(--font-heading);
+}
+
+.monthly-tooltip-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.monthly-tooltip-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.monthly-tooltip-value {
+  margin-left: auto;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.monthly-tooltip-value.income {
+  color: #34d399;
+}
+
+.monthly-tooltip-value.expense {
+  color: #fca5a5;
+}
+
+.monthly-tooltip-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 8px 0;
+}
+
+/* Summary Table */
+.monthly-summary-table {
+  background: rgba(15, 23, 42, 0.3);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+}
+
+.monthly-summary-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.monthly-summary-table thead {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.monthly-summary-table th {
+  padding: 0.85rem 1.25rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.monthly-summary-table th:not(:first-child) {
+  text-align: right;
+}
+
+.monthly-summary-table td {
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  font-size: 0.95rem;
+}
+
+.monthly-summary-table td:not(:first-child) {
+  text-align: right;
+}
+
+.monthly-summary-table .month-name {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.monthly-summary-table .amount-income {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.monthly-summary-table .amount-expense {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.monthly-summary-table tbody tr {
+  transition: var(--transition-smooth);
+}
+
+.monthly-summary-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.monthly-summary-table tbody tr:last-child td {
+  border-bottom: none;
+}
